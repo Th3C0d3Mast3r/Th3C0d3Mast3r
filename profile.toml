@@ -14,7 +14,7 @@
 [me]
 github   = "Th3C0d3Mast3r"     # your GitHub username (this repo must be named the same)
 name     = "Devesh Acharya"    # shown in the terminal card
-leetcode = "unofficialme"      # leave "" to hide the LeetCode section
+leetcode = ""      # leave "" to hide the LeetCode section
 holopin  = "th3c0d3mast3r"     # leave "" to hide the Holopin board
 spotify_uid = "5gksq5griwfagbzr0dj1ekent"   # from spotify-github-profile; "" hides it
 
@@ -57,7 +57,7 @@ seconds_per_photo = 4.4
 
 [[hero.slides]]
 photo   = "koln.png"
-caption = "KÖLN, DE  ·  EXPLORING TECH"
+caption = "EXPLORING TECH AND LIFE"
 word    = "EXPLORER"
 
 [[hero.slides]]
@@ -77,7 +77,7 @@ word    = "MAX EFFORT"
 
 [[hero.slides]]
 photo   = "heidelberg.png"
-caption = "HEIDELBERG, DE  ·  BUILDING STUFF"
+caption = "BUILDING STUFF SOMETHING"
 word    = "BUILDER"
 
 
@@ -95,11 +95,6 @@ url   = "https://linkedin.com/in/itsdeveshacharya"
 label = "Instagram"
 logo  = "instagram"
 url   = "https://instagram.com/isitd3v3sh"
-
-[[badges.links]]
-label = "LeetCode"
-logo  = "leetcode"
-url   = "https://leetcode.com/u/unofficialme/"
 
 [[badges.links]]
 label = "Holopin"
