@@ -37,7 +37,12 @@
 <div align="center">
 
 <img src="./assets/generated/section-pinned.svg" alt="PINNED" width="100%" />
-<sub>your pinned repos show up here after the Action's first run</sub>
+<a href="https://github.com/Th3C0d3Mast3r/Network-Analyzer-and-Healer"><img src="https://raw.githubusercontent.com/Th3C0d3Mast3r/Th3C0d3Mast3r/output/pinned-1.svg" alt="Network-Analyzer-and-Healer" width="49%" /></a>
+<a href="https://github.com/Th3C0d3Mast3r/rfid-inventory-management"><img src="https://raw.githubusercontent.com/Th3C0d3Mast3r/Th3C0d3Mast3r/output/pinned-2.svg" alt="rfid-inventory-management" width="49%" /></a>
+<a href="https://github.com/Th3C0d3Mast3r/aerosol"><img src="https://raw.githubusercontent.com/Th3C0d3Mast3r/Th3C0d3Mast3r/output/pinned-3.svg" alt="aerosol" width="49%" /></a>
+<a href="https://github.com/Th3C0d3Mast3r/DVote"><img src="https://raw.githubusercontent.com/Th3C0d3Mast3r/Th3C0d3Mast3r/output/pinned-4.svg" alt="DVote" width="49%" /></a>
+<a href="https://github.com/Th3C0d3Mast3r/CafeModel"><img src="https://raw.githubusercontent.com/Th3C0d3Mast3r/Th3C0d3Mast3r/output/pinned-5.svg" alt="CafeModel" width="49%" /></a>
+<a href="https://github.com/Th3C0d3Mast3r/portfolioWebsite"><img src="https://raw.githubusercontent.com/Th3C0d3Mast3r/Th3C0d3Mast3r/output/pinned-6.svg" alt="portfolioWebsite" width="49%" /></a>
 
 </div>
 
