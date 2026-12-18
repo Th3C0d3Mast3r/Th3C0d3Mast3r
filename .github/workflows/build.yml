@@ -1,0 +1,89 @@
+# Rebuilds the whole profile. You never need to touch this file.
+#
+#   push to main  -> full rebuild (hero too, if photos/hero settings changed)
+#   every hour    -> refresh live cards (pins, active repos, stats, LeetCode)
+#   Actions tab   -> "Run workflow" button for a manual rebuild
+name: Build profile
+
+on:
+  push:
+    branches: [main]
+    paths: ["profile.toml", "assets/photos/**", "scripts/**", "requirements.txt", ".github/workflows/build.yml"]
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: build-profile
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      # hero tools are only needed when you push a change (not on the hourly refresh)
+      - name: Install hero tools
+        if: github.event_name != 'schedule'
+        run: pip install -r requirements.txt
+
+      - name: Cache background-removal model
+        if: github.event_name != 'schedule'
+        uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: rembg-isnet-v1
+
+      # start from the last published live cards, so a flaky source never blanks a card
+      - name: Restore last live cards
+        run: |
+          mkdir -p dist
+          if git fetch --depth 1 origin output 2>/dev/null; then
+            git --work-tree=dist checkout FETCH_HEAD -- . || true
+            git reset -q
+          fi
+
+      - name: Build
+        run: python scripts/build.py ${{ github.event_name == 'schedule' && '--no-hero' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}   # optional, see HOW-TO-EDIT.md
+
+      # live cards go to a history-less side branch: no hourly commits on main
+      - name: Publish live cards
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          commit_message: "refresh live cards"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # committed as the bot, so it never counts toward your contribution graph
+      - name: Save rebuilt README + cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/generated assets/photos/.cutouts scripts/icons.json
+          git diff --cached --quiet && exit 0
+          git commit -m "rebuild profile"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      # GitHub pauses scheduled workflows after 60 quiet days; this resets the clock
+      - name: Keep the hourly schedule alive
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/build.yml/enable"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

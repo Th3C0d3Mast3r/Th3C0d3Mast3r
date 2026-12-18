@@ -1,0 +1,174 @@
+# ╔══════════════════════════════════════════════════════════════════════╗
+# ║  profile.toml: the ONLY file you need to edit.                       ║
+# ║                                                                      ║
+# ║  Change anything here, commit, push. The "Build profile" Action      ║
+# ║  rebuilds README.md and every card (hero included) for you.          ║
+# ║  Then `git pull` to get the bot's rebuilt files locally.             ║
+# ║                                                                      ║
+# ║  README.md is GENERATED: edits made directly to it get overwritten.  ║
+# ║  Recipes for common changes: see HOW-TO-EDIT.md                      ║
+# ╚══════════════════════════════════════════════════════════════════════╝
+
+
+# ── who you are ─────────────────────────────────────────────────────────
+[me]
+github   = "Th3C0d3Mast3r"     # your GitHub username (this repo must be named the same)
+name     = "Devesh Acharya"    # shown in the terminal card
+leetcode = "unofficialme"      # leave "" to hide the LeetCode section
+holopin  = "th3c0d3mast3r"     # leave "" to hide the Holopin board
+spotify_uid = "5gksq5griwfagbzr0dj1ekent"   # from spotify-github-profile; "" hides it
+
+
+# ── page layout: sections top to bottom. Reorder or delete freely. ──────
+#   hero      the lock-screen banner          badges    social buttons + views
+#   intro     terminal card + GitHub stats    pinned    your pinned repos
+#   active    repos you commit to most        leetcode  LeetCode card
+#   toolbox   your skills                     offline   Spotify + Holopin
+#   footer    the sign-off card
+[layout]
+order = ["hero", "badges", "intro", "pinned", "active", "leetcode", "toolbox", "offline", "footer"]
+
+
+# ── colours: change a hex here and every card + the hero follow ─────────
+[colors]
+accent       = "#ffd60a"   # the yellow
+accent_light = "#ffe45c"   # top of gradients
+accent_dark  = "#ffb800"   # bottom of gradients
+hot          = "#ff9f0a"   # "hard" problems, ring end
+deep         = "#050506"   # space black (darkest)
+card         = "#0c0c0e"   # space black (card body)
+surface      = "#1c1c1e"   # space gray (raised bits)
+border       = "#2c2c2e"   # space gray (borders, empty bars)
+divider      = "#3a3a3c"   # space gray (lines, idle dots)
+text         = "#f2f2f7"
+text_dim     = "#aeaeb2"
+text_faint   = "#6e6e73"
+online       = "#30d158"   # the "live" dot
+
+
+# ── the hero: photo + small caption + giant word behind you ─────────────
+# Photos go in assets/photos/. Any jpg/png works: if it still has its
+# background, the Action removes it automatically (first time only).
+# Add, remove or reorder [[hero.slides]] blocks as you like.
+[hero]
+status_bar = "Th3C0d3Mast3r"          # text top-left, like a carrier name
+hint       = "SCROLL DOWN TO UNLOCK"  # text above the home bar
+seconds_per_photo = 4.4
+
+[[hero.slides]]
+photo   = "koln.png"
+caption = "KÖLN, DE  ·  EXPLORING TECH"
+word    = "EXPLORER"
+
+[[hero.slides]]
+photo   = "beatbox.png"
+caption = "LIVE ON STAGE  ·  NO AUTOTUNE"
+word    = "BEATBOXER"
+
+[[hero.slides]]
+photo   = "header.png"
+caption = "CORE  |  DEVOPS  |  WEB DEV"
+word    = "PROGRAMMER"
+
+[[hero.slides]]
+photo   = "ghibli_suit.png"
+caption = "LEVEL UP  ·  CERTIFIED"
+word    = "MAX EFFORT"
+
+[[hero.slides]]
+photo   = "heidelberg.png"
+caption = "HEIDELBERG, DE  ·  BUILDING STUFF"
+word    = "BUILDER"
+
+
+# ── buttons under the hero ──────────────────────────────────────────────
+# logo = any slug from https://simpleicons.org (lowercase, e.g. "x", "discord")
+[badges]
+profile_views = true
+
+[[badges.links]]
+label = "LinkedIn"
+logo  = "linkedin"
+url   = "https://linkedin.com/in/itsdeveshacharya"
+
+[[badges.links]]
+label = "Instagram"
+logo  = "instagram"
+url   = "https://instagram.com/isitd3v3sh"
+
+[[badges.links]]
+label = "LeetCode"
+logo  = "leetcode"
+url   = "https://leetcode.com/u/unofficialme/"
+
+[[badges.links]]
+label = "Holopin"
+logo  = "github"
+url   = "https://holopin.io/@th3c0d3mast3r"
+
+
+# ── terminal card: typed one command at a time ──────────────────────────
+# Wrap words in **double stars** to make them yellow. Keep `out` under ~55 chars.
+[[terminal]]
+cmd = "whoami"
+out = "Devesh Acharya   aka **Th3C0d3Mast3r**"
+
+[[terminal]]
+cmd = "cat stack.txt"
+out = "core | devops | web dev | security"
+
+[[terminal]]
+cmd = "ls ~/currently"
+out = "building-stuff/  exploring-tech/  beatboxing/"
+
+[[terminal]]
+cmd = "./side-quest --status"
+out = "you found me on GitHub.  **quest complete ✓**"
+
+[[terminal]]
+cmd = "echo $MOTTO"
+out = "**MAXIMUM EFFORT**"
+
+
+# ── toolbox: one row per group. Rows and items can be added freely. ─────
+# Logos are found automatically by name from simpleicons.org.
+# If a logo is wrong or missing, write  "Name:slug"   e.g. "Java:openjdk"
+# or give it a 1–2 letter tile          "Name:Xy"     e.g. "Photoshop:Ps"
+[toolbox]
+langs  = ["C", "Java:openjdk", "JavaScript", "Python", "PHP", "AssemblyScript", "MicroPython", "Shell:gnubash"]
+web    = ["HTML5", "CSS3:css", "Bootstrap", "React", "Node.js", "Express", "Apache"]
+data   = ["MongoDB", "MySQL", "NumPy", "Pandas", "Matplotlib:Mp", "BeautifulSoup:Bs"]
+devops = ["Docker", "Grafana", "Prometheus", "Loki:grafana", "Promtail:grafana", "rsyslog:Rs"]
+tools  = ["Git", "GitHub", "Postman", "Windows Terminal:Wt"]
+design = ["Figma", "Photoshop:Ps", "Lightroom:Lr", "Adobe CC:Ad", "Canva:Cv"]
+
+
+# ── section headers (numbers are added automatically from [layout]) ─────
+[sections]
+pinned   = { title = "PINNED",               note = "// mirrors my pinned repos · synced hourly" }
+active   = { title = "CURRENTLY COMMITTING", note = "// most commits in the last 30 days" }
+leetcode = { title = "LEETCODE",             note = "// solved, streak, heatmap" }
+toolbox  = { title = "TOOLBOX",              note = "// things I know" }
+offline  = { title = "OFF THE KEYBOARD",     note = "// now playing · holopin board" }
+
+
+# ── live cards ──────────────────────────────────────────────────────────
+[active]
+days      = 30      # look-back window
+max_repos = 5
+
+[stats]
+top_languages = 5
+# languages left out of the "top languages" bar
+skip_languages = ["HTML", "CSS", "SCSS", "Jupyter Notebook", "Makefile", "Dockerfile", "Batchfile", "Procfile"]
+
+[holopin]
+note = "took part in hacktoberfest for the first time in 2k24, was a great experience"
+
+
+# ── the sign-off card ───────────────────────────────────────────────────
+[footer]
+badge   = "SIDE-QUEST COMPLETE"
+message = "Congrats, you found me on GitHub. Your side-quest has come to an end."
+reward  = "+500 XP"
+signoff = "MAXIMUM EFFORT  ·  see you in the next commit"

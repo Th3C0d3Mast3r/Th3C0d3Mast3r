@@ -1,0 +1,6 @@
+pillow>=10
+opencv-python-headless>=4.8
+fonttools>=4.40
+numpy
+rembg>=2.0.50
+onnxruntime
