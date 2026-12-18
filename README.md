@@ -16,7 +16,6 @@
 <p>
 <a href="https://linkedin.com/in/itsdeveshacharya"><img src="https://img.shields.io/badge/LinkedIn-1c1c1e?style=for-the-badge&logo=linkedin&logoColor=ffd60a" alt="LinkedIn" /></a>
 <a href="https://instagram.com/isitd3v3sh"><img src="https://img.shields.io/badge/Instagram-1c1c1e?style=for-the-badge&logo=instagram&logoColor=ffd60a" alt="Instagram" /></a>
-<a href="https://leetcode.com/u/unofficialme/"><img src="https://img.shields.io/badge/LeetCode-1c1c1e?style=for-the-badge&logo=leetcode&logoColor=ffd60a" alt="LeetCode" /></a>
 <a href="https://holopin.io/@th3c0d3mast3r"><img src="https://img.shields.io/badge/Holopin-1c1c1e?style=for-the-badge&logo=github&logoColor=ffd60a" alt="Holopin" /></a>
 <img src="https://komarev.com/ghpvc/?username=Th3C0d3Mast3r&style=for-the-badge&color=ffd60a&labelColor=1c1c1e&label=PROFILE%20VIEWS" alt="Profile views" />
 </p>
@@ -52,15 +51,6 @@
 
 <img src="./assets/generated/section-active.svg" alt="CURRENTLY COMMITTING" width="100%" />
 <img src="https://raw.githubusercontent.com/Th3C0d3Mast3r/Th3C0d3Mast3r/output/active.svg" alt="Repos I am actively committing to" width="100%" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="./assets/generated/section-leetcode.svg" alt="LEETCODE" width="100%" />
-<a href="https://leetcode.com/u/unofficialme/"><img src="https://raw.githubusercontent.com/Th3C0d3Mast3r/Th3C0d3Mast3r/output/leetcode.svg" alt="LeetCode stats" width="100%" /></a>
 
 </div>
 
