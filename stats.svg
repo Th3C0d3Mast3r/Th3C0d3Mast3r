@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-label="GitHub stats" fill="none">
+<title>GitHub stats</title>
+<style>
+  .rise { animation: rise .9s cubic-bezier(.2,.8,.2,1) backwards; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out infinite; }
+  @keyframes pulse { from { transform: scale(1); opacity: .8; } to { transform: scale(3.2); opacity: 0; } }
+  .cur { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+</style>
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1c1e"/><stop offset="1" stop-color="#0c0c0e"/>
+    </linearGradient>
+    <linearGradient id="srim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="360">
+      <stop offset="0" stop-color="#ffd60a" stop-opacity=".85"/>
+      <stop offset=".35" stop-color="#2c2c2e" stop-opacity=".9"/>
+      <stop offset=".7" stop-color="#2c2c2e" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffd60a" stop-opacity=".35"/>
+      <animateTransform attributeName="gradientTransform" type="rotate"
+        values="0 300.0 180.0;360 300.0 180.0" dur="14s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="598" height="358" rx="18" fill="url(#sbg)" stroke="url(#srim)" stroke-width="1.5"/>
+  <line x1="1" y1="46" x2="599" y2="46" stroke="#2c2c2e"/>
+  <circle cx="26" cy="23" r="6" fill="#ff5f57"/><circle cx="46" cy="23" r="6" fill="#febc2e"/><circle cx="66" cy="23" r="6" fill="#28c840"/>
+  <text x="90.0" y="28.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" fill="#aeaeb2" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >github --stats</text>
+  <text x="462.8" y="28.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="12" fill="#6e6e73" textLength="115.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >synced 18:11 UTC</text><g class="rise" style="animation-delay:0.10s">
+    <rect x="26" y="66" width="174" height="80" rx="14" fill="#050506" fill-opacity=".55" stroke="#2c2c2e" stroke-opacity="1"/>
+    <text x="42" y="108" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#ffd60a">429</text>
+    <text x="42.0" y="130.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#6e6e73" textLength="144.9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >contributions in 2026</text></g><g class="rise" style="animation-delay:0.18s">
+    <rect x="212" y="66" width="174" height="80" rx="14" fill="#050506" fill-opacity=".55" stroke="#ffd60a" stroke-opacity="0.7"/>
+    <text x="228" y="108" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#ffd60a">12d</text>
+    <text x="228.0" y="130.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#6e6e73" textLength="96.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >current streak</text></g><g class="rise" style="animation-delay:0.26s">
+    <rect x="398" y="66" width="174" height="80" rx="14" fill="#050506" fill-opacity=".55" stroke="#2c2c2e" stroke-opacity="1"/>
+    <text x="414" y="108" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#f2f2f7">12d</text>
+    <text x="414.0" y="130.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#6e6e73" textLength="96.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >longest streak</text></g><g class="rise" style="animation-delay:0.34s">
+    <rect x="26" y="158" width="174" height="80" rx="14" fill="#050506" fill-opacity=".55" stroke="#2c2c2e" stroke-opacity="1"/>
+    <text x="42" y="200" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#f2f2f7">4</text>
+    <text x="42.0" y="222.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#6e6e73" textLength="82.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >stars earned</text></g><g class="rise" style="animation-delay:0.42s">
+    <rect x="212" y="158" width="174" height="80" rx="14" fill="#050506" fill-opacity=".55" stroke="#2c2c2e" stroke-opacity="1"/>
+    <text x="228" y="200" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#f2f2f7">39</text>
+    <text x="228.0" y="222.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#6e6e73" textLength="82.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >public repos</text></g><g class="rise" style="animation-delay:0.50s">
+    <rect x="398" y="158" width="174" height="80" rx="14" fill="#050506" fill-opacity=".55" stroke="#2c2c2e" stroke-opacity="1"/>
+    <text x="414" y="200" font-family="'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#f2f2f7">26</text>
+    <text x="414.0" y="222.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#6e6e73" textLength="62.1" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >followers</text></g>
+  <text x="26.0" y="266.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#6e6e73" textLength="89.7" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >top languages</text>
+  <clipPath id="lb"><rect x="26" y="278" width="548" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#lb)"><rect x="26.0" y="278" width="253.4" height="10" fill="#ffd60a"/><rect x="279.4" y="278" width="143.9" height="10" fill="#ffb800"/><rect x="423.3" y="278" width="84.7" height="10" fill="#be9734"/><rect x="507.9" y="278" width="20.7" height="10" fill="#949498"/><rect x="528.6" y="278" width="20.2" height="10" fill="#6e6e73"/><rect x="548.8" y="278" width="25.2" height="10" fill="#4d4d50"/></g><circle cx="30" cy="315" r="4" fill="#ffd60a"/><text x="40.0" y="319.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#aeaeb2" textLength="69.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >Python 46%</text><circle cx="131.0" cy="315" r="4" fill="#ffb800"/><text x="141.0" y="319.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#aeaeb2" textLength="96.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >TypeScript 26%</text><circle cx="259.6" cy="315" r="4" fill="#be9734"/><text x="269.6" y="319.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#aeaeb2" textLength="96.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >JavaScript 15%</text><circle cx="388.2" cy="315" r="4" fill="#949498"/><text x="398.2" y="319.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#aeaeb2" textLength="48.3" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >Java 4%</text><circle cx="468.5" cy="315" r="4" fill="#6e6e73"/><text x="478.5" y="319.0" font-family="'JetBrains Mono','SF Mono',ui-monospace,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#aeaeb2" textLength="27.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve" >C 4%</text>
+</svg>
